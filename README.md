@@ -11,3 +11,10 @@ POC Objectives:
 - Validate discoverability and monetization mechanisms.
 
 Rest of imperative information will be found in the link above.
+
+---
+
+To test, make sure you have Rust installed on your computer then do the following;
+- Clone GitHub repo
+- `cd flow-poc`
+- `cargo run`
